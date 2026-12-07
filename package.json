@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-fundamentals",
+  "version": "1.0.0",
+  "description": "Repositório para estudo e prática dos fundamentos de Node.js.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "fundamentals"
+  ],
+  "author": "Gui Dev",
+  "license": "MIT"
+}
